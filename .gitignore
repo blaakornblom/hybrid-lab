@@ -1,0 +1,10 @@
+*.pfx
+*.pem
+*.key
+.env
+*secret*
+*credential*
+output/
+reports/
+*.csv
+maester/*.html
