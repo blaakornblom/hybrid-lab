@@ -21,7 +21,7 @@ flowchart LR
   AD -->|GPO| PC
 ```
 
-Net: Hyper-V, innra net `192.168.50.0/24` (LabNAT), gátt 192.168.50.1.
+Net: Hyper-V, innra net `10.50.0.0/24` (LabNAT), gátt 192.168.50.1.
 
 ## Kunnátta: í byrjun og núna
 | Svið                         | Í byrjun (20. des. 2026) | Núna | ummæli |
